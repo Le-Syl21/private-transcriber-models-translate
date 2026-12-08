@@ -1,0 +1,94 @@
+{
+ "files": {
+  "Xenova/opus-mt-en-de/config.json": {
+   "size": 1411
+  },
+  "Xenova/opus-mt-en-de/generation_config.json": {
+   "size": 293
+  },
+  "Xenova/opus-mt-en-de/onnx/decoder_model_merged_quantized.onnx": {
+   "size": 56652404
+  },
+  "Xenova/opus-mt-en-de/onnx/encoder_model_quantized.onnx": {
+   "size": 49366942
+  },
+  "Xenova/opus-mt-en-de/tokenizer.json": {
+   "size": 5498450
+  },
+  "Xenova/opus-mt-en-de/tokenizer_config.json": {
+   "size": 280
+  },
+  "Xenova/opus-mt-en-es/config.json": {
+   "size": 1468
+  },
+  "Xenova/opus-mt-en-es/generation_config.json": {
+   "size": 293
+  },
+  "Xenova/opus-mt-en-es/onnx/decoder_model_merged_quantized.onnx": {
+   "size": 60212804
+  },
+  "Xenova/opus-mt-en-es/onnx/encoder_model_quantized.onnx": {
+   "size": 52899742
+  },
+  "Xenova/opus-mt-en-es/tokenizer.json": {
+   "size": 6262682
+  },
+  "Xenova/opus-mt-en-es/tokenizer_config.json": {
+   "size": 282
+  },
+  "Xenova/opus-mt-en-fr/config.json": {
+   "size": 1411
+  },
+  "Xenova/opus-mt-en-fr/generation_config.json": {
+   "size": 293
+  },
+  "Xenova/opus-mt-en-fr/onnx/decoder_model_merged_quantized.onnx": {
+   "size": 57381512
+  },
+  "Xenova/opus-mt-en-fr/onnx/encoder_model_quantized.onnx": {
+   "size": 50090398
+  },
+  "Xenova/opus-mt-en-fr/tokenizer.json": {
+   "size": 5637839
+  },
+  "Xenova/opus-mt-en-fr/tokenizer_config.json": {
+   "size": 280
+  },
+  "Xenova/opus-mt-en-it/config.json": {
+   "size": 1376
+  },
+  "Xenova/opus-mt-en-it/generation_config.json": {
+   "size": 293
+  },
+  "Xenova/opus-mt-en-it/onnx/decoder_model_merged_quantized.onnx": {
+   "size": 67970348
+  },
+  "Xenova/opus-mt-en-it/onnx/encoder_model_quantized.onnx": {
+   "size": 60597150
+  },
+  "Xenova/opus-mt-en-it/tokenizer.json": {
+   "size": 7904597
+  },
+  "Xenova/opus-mt-en-it/tokenizer_config.json": {
+   "size": 280
+  },
+  "Xenova/opus-mt-en-nl/config.json": {
+   "size": 1376
+  },
+  "Xenova/opus-mt-en-nl/generation_config.json": {
+   "size": 293
+  },
+  "Xenova/opus-mt-en-nl/onnx/decoder_model_merged_quantized.onnx": {
+   "size": 61258735
+  },
+  "Xenova/opus-mt-en-nl/onnx/encoder_model_quantized.onnx": {
+   "size": 53937565
+  },
+  "Xenova/opus-mt-en-nl/tokenizer.json": {
+   "size": 6433167
+  },
+  "Xenova/opus-mt-en-nl/tokenizer_config.json": {
+   "size": 280
+  }
+ }
+}
